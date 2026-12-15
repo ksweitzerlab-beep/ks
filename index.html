@@ -260,6 +260,60 @@ details.acc>p:first-of-type{margin-top:14px}
 .morerev .rgrid{margin-top:18px}
 @media(max-width:900px){.rgrid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}}
+/* EV THEME: стиль тренажёра Expert Voice (глубокий изумруд с градиентом, стеклянные и молочные объёмные плашки, песочное золото) */
+:root{color-scheme:dark;--green:#0f4a40;--sand:#ecc996;--sand2:#d9ad6c;--red:#ecc996;--bg:#0c3a33;--ink:#eef4f1;--soft:#b9d0c7;--line:rgba(255,255,255,.18);--card:rgba(255,255,255,.08);--green2:rgba(255,255,255,.08);--sandsoft:transparent}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+body{background:#0c3a33;color:var(--ink)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(120% 60% at 15% 0%,rgba(42,122,104,.85) 0%,rgba(42,122,104,0) 60%),
+ radial-gradient(90% 55% at 100% 35%,rgba(236,201,150,.28) 0%,rgba(236,201,150,0) 60%),
+ radial-gradient(110% 60% at 0% 80%,rgba(26,99,84,.7) 0%,rgba(26,99,84,0) 65%),
+ radial-gradient(80% 50% at 90% 100%,rgba(236,201,150,.18) 0%,rgba(236,201,150,0) 60%),
+ linear-gradient(170deg,#145446 0%,#0c3a33 45%,#08241f 100%)}
+.hero,.final,.sandband{background:transparent}
+h1,h2{color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.tag,.stagehead,.stage-l{color:var(--sand)}
+.lead,.hero .lead,.final .lead{color:#d7e6e0}
+.note{color:#fff}
+/* объёмные плашки */
+.glassy,.big,.small,.wider,.get,.faq details{background:linear-gradient(145deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 55%,rgba(255,255,255,.08) 100%);border:1px solid rgba(255,255,255,.18);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -10px 24px rgba(0,0,0,.12),0 18px 40px rgba(3,20,17,.45);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
+.big,.small,.wider{border-radius:24px}
+.get{border-radius:22px;padding:20px 20px 8px;border-top:1px solid rgba(255,255,255,.18)}
+.get h3{color:#fff}
+.faq details{border-radius:20px;padding:16px 20px;margin-bottom:12px}
+.faq details summary{color:#fff}
+.passport,.wcard,.price,.rcard,.stage{--ink:#18201d;--soft:#4a5651;--line:#e6dcc8;--card:#fff;--green2:#efe6d3;--red:#a86a2c;color:var(--ink);
+ background:linear-gradient(160deg,#ffffff 0%,#faf6ee 45%,#efe3cc 100%);border:1px solid rgba(255,255,255,.7);
+ box-shadow:inset 0 1px 0 #fff,inset 0 -14px 30px rgba(217,173,108,.18),0 24px 50px rgba(3,20,17,.5),0 4px 10px rgba(3,20,17,.25)}
+.stage{box-shadow:inset 0 1px 0 #fff,0 8px 18px rgba(3,20,17,.3)}
+.wcard,.rcard{border-radius:24px}
+.wcard h3,.price h3,.rcard b{color:#0f4a40}
+.passport{border-radius:26px}
+.s1{color:#b8452c}
+.price{border-radius:26px}
+.price.hot{--ink:#fff;--soft:#dce9e4;--red:#ecc996;color:#fff;background:linear-gradient(155deg,#1f6b5a 0%,#0f4a40 55%,#0a332c 100%);border:1px solid rgba(255,255,255,.16);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 22px 46px rgba(3,20,17,.55),0 0 0 2px rgba(236,201,150,.6)}
+.price.hot h3{color:#fff}
+.rcard blockquote::before{color:var(--sand2)}
+/* кнопки с объёмом */
+.btn{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 22px rgba(3,20,17,.35)}
+.btn.main{color:#18201d;background:linear-gradient(180deg,#f6dcb3 0%,#ecc996 55%,#d9ad6c 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 10px 22px rgba(180,130,60,.35)}
+.price:not(.hot) .btn{color:#fff;background:linear-gradient(180deg,#22735f 0%,#0f4a40 60%,#0b3d35 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 22px rgba(15,74,64,.45)}
+.btn.ghost{color:#fff;border:1px solid rgba(255,255,255,.3);background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.06))}
+.nav a{color:#fff}
+/* номера шагов и маршрут */
+.step::before{background:linear-gradient(180deg,#f6dcb3,#ecc996);color:#18201d;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 6px 14px rgba(180,130,60,.35)}
+.route::before{border-color:rgba(236,201,150,.6)}
+.stop::before{background:linear-gradient(180deg,#f6dcb3,#d9ad6c);border-color:#0c3a33}
+.stop b{color:#fff}
+.cur button{background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.06));border-color:rgba(255,255,255,.25);color:#fff}
+.cur button[aria-pressed="true"]{background:linear-gradient(180deg,#f6dcb3,#ecc996 55%,#d9ad6c);border-color:transparent;color:#18201d}
+.more{color:var(--sand)}
+.price:not(.hot) .more,.wcard .more,.rcard .more{color:#a86a2c}
+.consent,.final .pnote,.hero .pnote,.price.hot .pnote{color:#cfe0da}
+footer{color:#b9d0c7}
+@media(max-width:600px){h2{text-align:center}.tag{text-align:center}}
 </style>
 
 </head>
